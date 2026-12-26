@@ -1,5 +1,7 @@
 # Turing Completeness of C printf
 
+I, Darío Clavijo can only take credit for prompting several LLMs to make this piece of work.
+
 Does `printf` have enough computational power to be Turing complete on its own?
 The answer is nuanced, and this repository explores exactly where the boundary
 lies.
